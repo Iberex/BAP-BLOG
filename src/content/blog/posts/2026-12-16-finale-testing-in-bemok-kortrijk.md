@@ -146,6 +146,10 @@ inhoud:
       * Als de Krabbel(s) het einde halen: de kinderen zien hun plaats op het
       scorebord en hun Krabbel(s) die rondlopen in hun nieuwe wereld.
     _template: tekst
+  - beelden:
+      - src: /BAP-BLOG/beelden/IMG_0159.png
+      - src: /BAP-BLOG/beelden/IMG_0164.png
+    _template: galerij
 pubDatetime: 2026-12-16T09:30:00Z
 draft: false
 ---
